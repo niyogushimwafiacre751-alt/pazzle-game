@@ -13,6 +13,7 @@
 <script>
 
 export default {
+
     name: "Records-component",
     data(){
         return {
@@ -22,13 +23,14 @@ export default {
     },
     created(){
         // once the component is created 
-        // all previous times set by the user will be displayed automatically
+        // all previous times set by the user will be displayed automatically 
         this.getRecords();
 
     },
     methods: {
         // method to obtain fastest time from local storage
         // returns an empty array if "records" isnt found
+    
         getRecords(){
             const records = JSON.parse(localStorage.getItem('records')) || [];
             // reactive property set to localstoarge or default
